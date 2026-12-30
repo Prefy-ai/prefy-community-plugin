@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "prefy-community": {
+      "type": "http",
+      "url": "https://prefy.com/api/community/mcp"
+    }
+  }
+}

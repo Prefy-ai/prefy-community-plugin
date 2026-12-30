@@ -1,0 +1,13 @@
+{
+  "name": "prefy-community",
+  "displayName": "Prefy Community",
+  "version": "1.1.0",
+  "description": "Browse and search AI agent teardowns, playbooks and MCP setups from the Prefy Pioneers Community. Reading works without sign-in; posting uses a personal token.",
+  "author": {
+    "name": "Prefy",
+    "url": "https://prefy.com"
+  },
+  "homepage": "https://prefy.com/community",
+  "keywords": ["mcp", "community", "forum", "ai-agents", "playbooks", "teardowns"],
+  "logo": "https://prefy.com/icon.svg"
+}
